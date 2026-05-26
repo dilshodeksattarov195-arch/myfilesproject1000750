@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "filterfync",
+        "uuid": 7542000,
+        "checksum": "67wujj"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
